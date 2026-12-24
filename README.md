@@ -6,6 +6,8 @@
 
 ![梯度泡沫铝三维模型，颜色越蓝骨架越粗](docs/foam.png)
 
+**[在线查看三维模型](https://bc253181-coder.github.io/gradient-foam-battery-sim/)**，可以拖动旋转和缩放。
+
 > **这些是简化数值模型的结果，不是实验数据。** 适合看趋势和学习，不能直接当作设计依据或实测成果引用。代码由 AI（Claude）编写，使用前请自行核对。
 
 ## 主要结果
@@ -73,6 +75,7 @@ python crush_stats.py          # 6 组泡沫，结果写入 results/crush.csv
 | `crush.py`、`crush_stats.py` | 建泡沫网格、多组随机统计。`uni` 均质，`hard` 密侧迎撞，`soft` 疏侧迎撞 |
 | `foam3d.py` | 三维 Voronoi 开孔泡沫，按目标孔隙率调整骨架粗细 |
 | `models/` | 60 × 30 × 18 mm 梯度泡沫 STL，6391 根骨架 |
+| `docs/` | 在线三维模型网页，内含 [three.js](https://threejs.org/)（MIT 许可） |
 | `results/` | 上面表格对应的原始结果 |
 
 ## 局限
